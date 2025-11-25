@@ -1,0 +1,14 @@
+pair_index,mid1,mid2,similarity,crosses,PCA,video
+0,0,2,1.0,False,Mean_PCA_5,pulp_fiction_6m.mp4
+1,2,3,1.0,True,Mean_PCA_5,pulp_fiction_6m.mp4
+2,3,5,0.4942957725008788,False,Mean_PCA_5,pulp_fiction_6m.mp4
+3,5,7,-0.4879849253589965,True,Mean_PCA_5,pulp_fiction_6m.mp4
+4,7,11,0.9208339718143602,False,Mean_PCA_5,pulp_fiction_6m.mp4
+5,11,14,-0.2772687780734138,True,Mean_PCA_5,pulp_fiction_6m.mp4
+6,14,17,-0.2460769452624719,False,Mean_PCA_5,pulp_fiction_6m.mp4
+7,17,20,1.0,True,Mean_PCA_5,pulp_fiction_6m.mp4
+8,20,22,-0.3968050688878721,False,Mean_PCA_5,pulp_fiction_6m.mp4
+9,22,24,-0.2066984496435986,True,Mean_PCA_5,pulp_fiction_6m.mp4
+10,24,24,1.0,False,Mean_PCA_5,pulp_fiction_6m.mp4
+11,24,25,-1.0,True,Mean_PCA_5,pulp_fiction_6m.mp4
+12,25,25,1.0,False,Mean_PCA_5,pulp_fiction_6m.mp4

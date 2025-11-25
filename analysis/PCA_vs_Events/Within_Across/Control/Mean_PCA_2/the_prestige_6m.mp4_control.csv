@@ -1,0 +1,4 @@
+PCA,video,event_index,within_value,across_value,difference,mid1,mid2,type
+Mean_PCA_2,the_prestige_6m.mp4,1,0.1523743713883621,0.07866394082693014,0.07371043056143196,1,3,control_fake_boundary
+Mean_PCA_2,the_prestige_6m.mp4,5,0.056634469328161234,0.04904418082012443,0.007590288508036801,12,16,control_fake_boundary
+Mean_PCA_2,the_prestige_6m.mp4,6,0.07784464016206037,,,20,24,control_fake_boundary

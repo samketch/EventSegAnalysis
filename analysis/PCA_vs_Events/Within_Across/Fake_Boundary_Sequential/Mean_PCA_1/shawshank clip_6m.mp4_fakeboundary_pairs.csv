@@ -1,0 +1,18 @@
+pair_index,mid1,mid2,similarity,crosses,PCA,video
+0,0,0,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4
+1,0,2,-1.0,True,Mean_PCA_1,shawshank clip_6m.mp4
+2,2,4,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4
+3,4,7,0.8032433925482896,True,Mean_PCA_1,shawshank clip_6m.mp4
+4,7,10,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4
+5,10,12,-0.5865403909015917,True,Mean_PCA_1,shawshank clip_6m.mp4
+6,12,13,0.6472732368018952,False,Mean_PCA_1,shawshank clip_6m.mp4
+7,13,15,0.7904537843597553,True,Mean_PCA_1,shawshank clip_6m.mp4
+8,15,17,-0.434835501990706,False,Mean_PCA_1,shawshank clip_6m.mp4
+9,17,19,-0.8794820230862069,True,Mean_PCA_1,shawshank clip_6m.mp4
+10,19,21,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4
+11,21,23,0.5147993866296725,True,Mean_PCA_1,shawshank clip_6m.mp4
+12,23,23,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4
+13,23,24,-0.41535708507637,True,Mean_PCA_1,shawshank clip_6m.mp4
+14,24,24,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4
+15,24,25,-0.2208858334759215,True,Mean_PCA_1,shawshank clip_6m.mp4
+16,25,25,1.0,False,Mean_PCA_1,shawshank clip_6m.mp4

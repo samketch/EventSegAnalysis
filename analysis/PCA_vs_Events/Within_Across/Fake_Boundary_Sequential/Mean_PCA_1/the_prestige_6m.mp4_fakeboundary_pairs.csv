@@ -1,0 +1,14 @@
+pair_index,mid1,mid2,similarity,crosses,PCA,video
+0,1,3,0.2313043795814982,False,Mean_PCA_1,the_prestige_6m.mp4
+1,3,4,-0.2360997176053396,True,Mean_PCA_1,the_prestige_6m.mp4
+2,4,6,0.135895990041539,False,Mean_PCA_1,the_prestige_6m.mp4
+3,6,7,0.122287200094773,True,Mean_PCA_1,the_prestige_6m.mp4
+4,7,7,1.0,False,Mean_PCA_1,the_prestige_6m.mp4
+5,7,8,-0.0410850574092452,True,Mean_PCA_1,the_prestige_6m.mp4
+6,8,9,0.4732585601660786,False,Mean_PCA_1,the_prestige_6m.mp4
+7,9,12,-1.0,True,Mean_PCA_1,the_prestige_6m.mp4
+8,12,16,0.096118834240574,False,Mean_PCA_1,the_prestige_6m.mp4
+9,16,19,-0.0252353420842007,True,Mean_PCA_1,the_prestige_6m.mp4
+10,19,23,0.0542746423668744,False,Mean_PCA_1,the_prestige_6m.mp4
+11,23,25,0.2055752397572782,True,Mean_PCA_1,the_prestige_6m.mp4
+12,25,25,1.0,False,Mean_PCA_1,the_prestige_6m.mp4

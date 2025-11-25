@@ -1,0 +1,3 @@
+Test,Statistic,p_value
+Levene equal variances,0.4434254888739041,0.8137062069029188
+Shapiro residual normality,0.9641418746091948,0.39339997189058323

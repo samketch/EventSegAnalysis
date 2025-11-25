@@ -1,0 +1,4 @@
+PCA,video,event_index,within_value,across_value,difference,mid1,mid2,type
+Mean_PCA_5,back to the future_6m.mp4,2,0.18489022911394276,0.15605256975287446,0.028837659361068302,1,4,control_fake_boundary
+Mean_PCA_5,back to the future_6m.mp4,3,-0.06445842306151846,0.37146513369034834,-0.4359235567518668,7,10,control_fake_boundary
+Mean_PCA_5,back to the future_6m.mp4,4,-0.12376505205010353,-0.04281873644705717,-0.08094631560304635,14,18,control_fake_boundary

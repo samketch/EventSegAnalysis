@@ -1,0 +1,24 @@
+pair_index,mid1,mid2,similarity,crosses,PCA,video
+0,1,4,-0.412898084622073,False,Mean_PCA_1,Movie Task-summer
+1,4,6,-0.6809875625720775,True,Mean_PCA_1,Movie Task-summer
+2,6,6,1.0,False,Mean_PCA_1,Movie Task-summer
+3,6,7,0.606168208334508,True,Mean_PCA_1,Movie Task-summer
+4,7,9,0.7631408174140666,False,Mean_PCA_1,Movie Task-summer
+5,9,10,0.1765809500330503,True,Mean_PCA_1,Movie Task-summer
+6,10,12,0.0501456174586375,False,Mean_PCA_1,Movie Task-summer
+7,12,14,-0.973640780041294,True,Mean_PCA_1,Movie Task-summer
+8,14,16,1.0,False,Mean_PCA_1,Movie Task-summer
+9,16,18,0.0491264194206766,True,Mean_PCA_1,Movie Task-summer
+10,18,18,1.0,False,Mean_PCA_1,Movie Task-summer
+11,18,20,-0.0146699285304535,True,Mean_PCA_1,Movie Task-summer
+12,20,22,0.3961433575938016,False,Mean_PCA_1,Movie Task-summer
+13,22,23,-0.3931982793794128,True,Mean_PCA_1,Movie Task-summer
+14,23,23,1.0,False,Mean_PCA_1,Movie Task-summer
+15,23,26,-0.0231282247575812,True,Mean_PCA_1,Movie Task-summer
+16,26,32,0.0908176015735924,False,Mean_PCA_1,Movie Task-summer
+17,32,35,-0.3187286306754617,True,Mean_PCA_1,Movie Task-summer
+18,35,35,1.0,False,Mean_PCA_1,Movie Task-summer
+19,35,36,0.0150290446929892,True,Mean_PCA_1,Movie Task-summer
+20,36,37,0.0449603486053037,False,Mean_PCA_1,Movie Task-summer
+21,37,38,0.3233456677158629,True,Mean_PCA_1,Movie Task-summer
+22,38,38,1.0,False,Mean_PCA_1,Movie Task-summer

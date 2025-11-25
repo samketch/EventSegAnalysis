@@ -1,0 +1,29 @@
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:               Response   R-squared:                       0.350
+Model:                            OLS   Adj. R-squared:                  0.214
+Method:                 Least Squares   F-statistic:                     2.581
+Date:                Tue, 11 Nov 2025   Prob (F-statistic):             0.0527
+Time:                        11:24:08   Log-Likelihood:                -51.081
+No. Observations:                  30   AIC:                             114.2
+Df Residuals:                      24   BIC:                             122.6
+Df Model:                           5                                         
+Covariance Type:            nonrobust                                         
+====================================================================================================
+                                       coef    std err          t      P>|t|      [0.025      0.975]
+----------------------------------------------------------------------------------------------------
+Intercept                            4.6667      0.857      5.443      0.000       2.897       6.436
+C(VideoName)[T.backToFuture.mp4]     0.5000      1.050      0.476      0.638      -1.667       2.667
+C(VideoName)[T.c4.mp4]              -2.0000      1.050     -1.905      0.069      -4.167       0.167
+C(VideoName)[T.lms.mp4]             -1.3333      1.050     -1.270      0.216      -3.500       0.834
+C(VideoName)[T.prestige.mp4]        -1.9167      1.134     -1.690      0.104      -4.257       0.424
+C(VideoName)[T.pulpFiction.mp4]     -1.6667      1.084     -1.537      0.137      -3.905       0.571
+==============================================================================
+Omnibus:                        2.057   Durbin-Watson:                   1.677
+Prob(Omnibus):                  0.358   Jarque-Bera (JB):                1.622
+Skew:                           0.561   Prob(JB):                        0.444
+Kurtosis:                       2.809   Cond. No.                         8.70
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.

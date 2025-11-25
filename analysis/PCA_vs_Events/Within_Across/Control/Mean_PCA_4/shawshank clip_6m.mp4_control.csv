@@ -1,0 +1,5 @@
+PCA,video,event_index,within_value,across_value,difference,mid1,mid2,type
+Mean_PCA_4,shawshank clip_6m.mp4,3,0.07339987526410367,0.0722970372392502,0.0011028380248534753,3,5,control_fake_boundary
+Mean_PCA_4,shawshank clip_6m.mp4,4,0.022633947467454795,0.03317274269575114,-0.010538795228296347,7,10,control_fake_boundary
+Mean_PCA_4,shawshank clip_6m.mp4,6,0.0005330779568660216,0.05739394058587585,-0.05686086262900983,15,17,control_fake_boundary
+Mean_PCA_4,shawshank clip_6m.mp4,7,0.10446748037676197,0.19626202663201836,-0.09179454625525639,19,21,control_fake_boundary

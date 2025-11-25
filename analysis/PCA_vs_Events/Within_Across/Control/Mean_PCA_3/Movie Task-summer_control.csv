@@ -1,0 +1,6 @@
+PCA,video,event_index,within_value,across_value,difference,mid1,mid2,type
+Mean_PCA_3,Movie Task-summer,1,0.006245686669577738,0.0459951313581484,-0.03974944468857066,1,4,control_fake_boundary
+Mean_PCA_3,Movie Task-summer,4,0.07055935592941917,0.11190571790427645,-0.041346361974857276,11,13,control_fake_boundary
+Mean_PCA_3,Movie Task-summer,5,0.13137047415695188,0.12372078501019233,0.00764968914675955,15,17,control_fake_boundary
+Mean_PCA_3,Movie Task-summer,7,0.13593857019463115,-0.0008587511021194594,0.13679732129675062,21,23,control_fake_boundary
+Mean_PCA_3,Movie Task-summer,8,0.13677676583431686,0.0022917596604115817,0.13448500617390527,27,33,control_fake_boundary

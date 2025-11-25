@@ -1,0 +1,9 @@
+Video,n_thought_boundaries,n_event_boundaries,n_overlap,prop_overlap,mean_offset_s
+12 years_6m.mp4,20,9,5,0.25,-0.4
+back to the future_6m.mp4,21,10,5,0.23809523809523808,-2.2
+movie task-c4,33,10,5,0.15151515151515152,2.8
+movie task-lms,30,13,4,0.13333333333333333,-1.25
+movie task-summer,32,14,5,0.15625,1.0
+pulp_fiction_6m.mp4,18,7,3,0.16666666666666666,-0.3333333333333333
+shawshank clip_6m.mp4,21,10,7,0.3333333333333333,0.42857142857142855
+the_prestige_6m.mp4,23,7,7,0.30434782608695654,-1.4285714285714286

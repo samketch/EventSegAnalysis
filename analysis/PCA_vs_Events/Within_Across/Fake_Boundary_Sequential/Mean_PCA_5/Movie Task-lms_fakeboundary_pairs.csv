@@ -1,0 +1,26 @@
+pair_index,mid1,mid2,similarity,crosses,PCA,video
+0,0,0,1.0,False,Mean_PCA_5,Movie Task-lms
+1,0,1,-0.8015775753240614,False,Mean_PCA_5,Movie Task-lms
+2,1,4,1.0,False,Mean_PCA_5,Movie Task-lms
+3,4,7,1.0,True,Mean_PCA_5,Movie Task-lms
+4,7,9,1.0,False,Mean_PCA_5,Movie Task-lms
+5,9,10,0.193582414257725,True,Mean_PCA_5,Movie Task-lms
+6,10,11,0.0545381087408872,False,Mean_PCA_5,Movie Task-lms
+7,11,12,-0.1267327884220278,True,Mean_PCA_5,Movie Task-lms
+8,12,13,0.1285921031180336,False,Mean_PCA_5,Movie Task-lms
+9,13,14,-0.1643185147045545,True,Mean_PCA_5,Movie Task-lms
+10,14,14,1.0,False,Mean_PCA_5,Movie Task-lms
+11,14,16,0.0476094350895055,True,Mean_PCA_5,Movie Task-lms
+12,16,18,0.1024254475692235,False,Mean_PCA_5,Movie Task-lms
+13,18,20,-0.2101112382031871,True,Mean_PCA_5,Movie Task-lms
+14,20,22,0.0951203814287479,False,Mean_PCA_5,Movie Task-lms
+15,22,23,0.4766447588030055,True,Mean_PCA_5,Movie Task-lms
+16,23,24,1.0,False,Mean_PCA_5,Movie Task-lms
+17,24,25,1.0,True,Mean_PCA_5,Movie Task-lms
+18,25,27,1.0,False,Mean_PCA_5,Movie Task-lms
+19,27,29,1.0,True,Mean_PCA_5,Movie Task-lms
+20,29,32,0.6581110918586888,False,Mean_PCA_5,Movie Task-lms
+21,32,34,0.1021755864255418,True,Mean_PCA_5,Movie Task-lms
+22,34,35,-0.0143622471522447,False,Mean_PCA_5,Movie Task-lms
+23,35,36,0.0569348437016074,True,Mean_PCA_5,Movie Task-lms
+24,36,38,-0.4375507683385442,False,Mean_PCA_5,Movie Task-lms

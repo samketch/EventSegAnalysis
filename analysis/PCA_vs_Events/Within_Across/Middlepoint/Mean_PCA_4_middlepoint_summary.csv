@@ -1,0 +1,2 @@
+PCA,video,event_index,within_value,across_value,lag_used,center_idx,segment_length,type
+Mean_PCA_4,Movie Task-summer,11,0.054336285942689994,0.09278436896137196,1,34,5,segment_middle

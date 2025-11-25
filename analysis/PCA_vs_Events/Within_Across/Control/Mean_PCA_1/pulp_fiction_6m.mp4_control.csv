@@ -1,0 +1,4 @@
+PCA,video,event_index,within_value,across_value,difference,mid1,mid2,type
+Mean_PCA_1,pulp_fiction_6m.mp4,3,-0.07322798802477096,0.18991029652310265,-0.2631382845478736,7,11,control_fake_boundary
+Mean_PCA_1,pulp_fiction_6m.mp4,4,-0.012702814646758492,0.07765109406019523,-0.09035390870695371,14,18,control_fake_boundary
+Mean_PCA_1,pulp_fiction_6m.mp4,5,0.07808013851194381,0.05193845484055755,0.026141683671386265,21,23,control_fake_boundary

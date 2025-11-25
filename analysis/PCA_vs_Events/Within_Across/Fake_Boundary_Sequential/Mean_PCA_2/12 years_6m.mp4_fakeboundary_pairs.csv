@@ -1,0 +1,16 @@
+pair_index,mid1,mid2,similarity,crosses,PCA,video
+0,0,1,-1.0,False,Mean_PCA_2,12 years_6m.mp4
+1,1,2,-1.0,True,Mean_PCA_2,12 years_6m.mp4
+2,2,3,-0.0993762531952211,False,Mean_PCA_2,12 years_6m.mp4
+3,3,6,0.055618664335741,True,Mean_PCA_2,12 years_6m.mp4
+4,6,10,-0.3863766650922948,False,Mean_PCA_2,12 years_6m.mp4
+5,10,12,-0.1419988972404824,True,Mean_PCA_2,12 years_6m.mp4
+6,12,13,0.0790725383149543,False,Mean_PCA_2,12 years_6m.mp4
+7,13,14,-0.0178617489280335,True,Mean_PCA_2,12 years_6m.mp4
+8,14,14,1.0,False,Mean_PCA_2,12 years_6m.mp4
+9,14,16,-0.0435246092181927,True,Mean_PCA_2,12 years_6m.mp4
+10,16,19,-1.0,False,Mean_PCA_2,12 years_6m.mp4
+11,19,22,-0.3667397379450924,True,Mean_PCA_2,12 years_6m.mp4
+12,22,24,-0.2584201709708147,False,Mean_PCA_2,12 years_6m.mp4
+13,24,25,0.2601778475073548,True,Mean_PCA_2,12 years_6m.mp4
+14,25,25,1.0,False,Mean_PCA_2,12 years_6m.mp4

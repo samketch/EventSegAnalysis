@@ -1,0 +1,15 @@
+         Mixed Linear Model Regression Results
+=======================================================
+Model:            MixedLM Dependent Variable: Switch   
+No. Observations: 258     Method:             ML       
+No. Groups:       8       Scale:              0.1781   
+Min. group size:  27      Log-Likelihood:     -143.5296
+Max. group size:  41      Converged:          No       
+Mean group size:  32.2                                 
+-------------------------------------------------------
+             Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+-------------------------------------------------------
+Intercept     0.777    0.030 26.174 0.000  0.719  0.835
+IsBoundary   -0.045    0.064 -0.708 0.479 -0.170  0.080
+Group Var     0.000                                    
+=======================================================

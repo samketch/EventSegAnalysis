@@ -1,0 +1,4 @@
+PCA,video,event_index,within_value,across_value,difference,mid1,mid2,type
+Mean_PCA_3,12 years_6m.mp4,4,0.0034605009690546183,-0.07199825514374959,0.07545875611280421,6,10,control_fake_boundary
+Mean_PCA_3,12 years_6m.mp4,7,0.043541528319964426,0.03447614054595138,0.00906538777401305,17,20,control_fake_boundary
+Mean_PCA_3,12 years_6m.mp4,8,0.12860922136656847,,,23,25,control_fake_boundary
