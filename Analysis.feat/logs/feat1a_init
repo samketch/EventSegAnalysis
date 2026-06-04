@@ -1,0 +1,6 @@
+</pre><hr>Initialisation<br><pre>
+
+/home/samketch/fsl/bin/fslmaths /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis/sub-1_task-500daysofsummer_bold_blur_censor_cut prefiltered_func_data -odt float
+Total original volumes = 616
+
+/home/samketch/fsl/bin/fslroi prefiltered_func_data example_func 308 1

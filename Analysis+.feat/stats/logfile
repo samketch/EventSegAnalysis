@@ -1,0 +1,3 @@
+/home/samketch/fsl/bin/film_gls --in=filtered_func_data --rn=stats --pd=design.mat --thr=0.000000 --sa --ms=5 --con=design.con 
+---------------------------------------------
+

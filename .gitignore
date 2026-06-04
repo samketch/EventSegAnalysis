@@ -1,0 +1,22 @@
+# Large fMRI data (subject-level NIfTI, feat outputs, RSA matrices)
+data/8_movies_fmri/
+
+# NIfTI compressed files anywhere in the repo (all are >100 MB)
+*.nii.gz
+
+# Large audio files
+data/Embeddings/Audio_Embeddings/files/
+
+# Large audio embedding outputs
+data/Embeddings/Audio_Embeddings/outputs/
+
+# Large CSV data files
+data/PCA_Gradient_EventSeg_analysis_ready.csv
+data/master_with_modality_change.csv
+data/Interpolated_Gradient_PCA_KDE_timecourse.csv
+data/Master_Gradient_interp_PCA_KDE_timecourse.csv
+data/Embeddings/Semantic_Embeddings/Full_Dataset_with_semantics.csv
+Archive/Modality_Change/AllVideos_ModalityChange.csv
+
+# VSCode
+.vscode/

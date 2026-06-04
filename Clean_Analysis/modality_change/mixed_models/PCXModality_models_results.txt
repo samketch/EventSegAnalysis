@@ -1,0 +1,1117 @@
+KDE timecourse PC × Modality interaction models
+=============================================
+
+Rows: 292221 
+Participants: 226 
+Videos: 8 
+
+=============================================
+ANALYSES FOR PCA_1 
+=============================================
+
+MODEL: PCA_1 × VisualChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_vis
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823614  -2823519   1411816  -2823632    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9953 -0.6639 -0.2690  0.4136  4.6189 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.604e-07 0.0006004
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                       Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)           2.320e-03  2.123e-04  7.998e+00  10.930 4.36e-06 ***
+VisualChange_z        2.018e-04  3.178e-06  2.851e+05  63.512  < 2e-16 ***
+PCA_1                -1.625e-05  3.484e-06  2.851e+05  -4.664 3.11e-06 ***
+SemanticChange_z      1.303e-04  3.088e-06  2.851e+05  42.207  < 2e-16 ***
+AudioChange_z        -3.628e-05  3.047e-06  2.851e+05 -11.905  < 2e-16 ***
+VisualChange_z:PCA_1  7.408e-07  3.394e-06  2.851e+05   0.218    0.827    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ PCA_1  SmntC_ AdChn_
+VisulChng_z  0.000                            
+PCA_1        0.001  0.004                     
+SmntcChng_z  0.000 -0.003  0.002              
+AudioChng_z  0.000  0.036 -0.012  0.037       
+VslC_:PCA_1  0.000  0.009  0.000  0.003  0.017
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                        Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+VisualChange_z       0.0118029 0.0118029     1 285100 4033.7653 < 2.2e-16 ***
+PCA_1                0.0000636 0.0000636     1 285103   21.7513 3.105e-06 ***
+SemanticChange_z     0.0052125 0.0052125     1 285099 1781.4203 < 2.2e-16 ***
+AudioChange_z        0.0004147 0.0004147     1 285100  141.7360 < 2.2e-16 ***
+VisualChange_z:PCA_1 0.0000001 0.0000001     1 285099    0.0476    0.8272    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_1 × SemanticChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_sem
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823614  -2823519   1411816  -2823632    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9967 -0.6639 -0.2690  0.4135  4.6209 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.605e-07 0.0006004
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.320e-03  2.123e-04  8.000e+00  10.930 4.35e-06 ***
+SemanticChange_z        1.304e-04  3.088e-06  2.851e+05  42.209  < 2e-16 ***
+PCA_1                  -1.624e-05  3.484e-06  2.851e+05  -4.662 3.14e-06 ***
+VisualChange_z          2.018e-04  3.178e-06  2.851e+05  63.514  < 2e-16 ***
+AudioChange_z          -3.628e-05  3.047e-06  2.851e+05 -11.907  < 2e-16 ***
+SemanticChange_z:PCA_1  1.557e-06  3.346e-06  2.851e+05   0.465    0.642    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) SmntC_ PCA_1  VslCh_ AdChn_
+SmntcChng_z  0.000                            
+PCA_1        0.001  0.002                     
+VisulChng_z  0.000 -0.003  0.004              
+AudioChng_z  0.000  0.037 -0.012  0.036       
+SmnC_:PCA_1  0.000  0.011  0.004  0.002  0.007
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+SemanticChange_z       0.0052130 0.0052130     1 285099 1781.5990 < 2.2e-16 ***
+PCA_1                  0.0000636 0.0000636     1 285103   21.7320 3.137e-06 ***
+VisualChange_z         0.0118035 0.0118035     1 285100 4033.9871 < 2.2e-16 ***
+AudioChange_z          0.0004149 0.0004149     1 285100  141.7803 < 2.2e-16 ***
+SemanticChange_z:PCA_1 0.0000006 0.0000006     1 285099    0.2165    0.6417    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_1 × AudioChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_aud
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823937  -2823842   1411977  -2823955    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0213 -0.6619 -0.2666  0.4152  4.5975 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.599e-07 0.0005999
+ Residual              2.923e-06 0.0017096
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                      Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)          2.321e-03  2.121e-04  7.996e+00  10.940 4.34e-06 ***
+AudioChange_z       -3.454e-05  3.047e-06  2.851e+05 -11.338  < 2e-16 ***
+PCA_1               -1.521e-05  3.482e-06  2.851e+05  -4.369 1.25e-05 ***
+VisualChange_z       2.009e-04  3.177e-06  2.851e+05  63.252  < 2e-16 ***
+SemanticChange_z     1.301e-04  3.086e-06  2.851e+05  42.147  < 2e-16 ***
+AudioChange_z:PCA_1 -5.669e-05  3.154e-06  2.851e+05 -17.976  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) AdChn_ PCA_1  VslCh_ SmntC_
+AudioChng_z  0.000                            
+PCA_1        0.001 -0.011                     
+VisulChng_z  0.000  0.036  0.004              
+SmntcChng_z  0.000  0.037  0.001 -0.003       
+AdCh_:PCA_1  0.000 -0.032 -0.016  0.016  0.005
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                       Sum Sq   Mean Sq NumDF  DenDF  F value    Pr(>F)    
+AudioChange_z       0.0003757 0.0003757     1 285100  128.551 < 2.2e-16 ***
+PCA_1               0.0000558 0.0000558     1 285103   19.091 1.247e-05 ***
+VisualChange_z      0.0116934 0.0116934     1 285100 4000.870 < 2.2e-16 ***
+SemanticChange_z    0.0051918 0.0051918     1 285099 1776.352 < 2.2e-16 ***
+AudioChange_z:PCA_1 0.0009444 0.0009444     1 285099  323.119 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_1 × All stimulus changes
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_all
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823933  -2823817   1411978  -2823955    285096 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0129 -0.6622 -0.2666  0.4150  4.5995 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.598e-07 0.0005998
+ Residual              2.923e-06 0.0017096
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.121e-04  8.003e+00  10.941 4.31e-06 ***
+PCA_1                  -1.521e-05  3.482e-06  2.851e+05  -4.369 1.25e-05 ***
+VisualChange_z          2.009e-04  3.177e-06  2.851e+05  63.241  < 2e-16 ***
+SemanticChange_z        1.301e-04  3.087e-06  2.851e+05  42.140  < 2e-16 ***
+AudioChange_z          -3.458e-05  3.047e-06  2.851e+05 -11.348  < 2e-16 ***
+PCA_1:VisualChange_z   -2.253e-06  3.396e-06  2.851e+05  -0.663    0.507    
+PCA_1:SemanticChange_z -7.421e-07  3.347e-06  2.851e+05  -0.222    0.825    
+PCA_1:AudioChange_z    -5.682e-05  3.160e-06  2.851e+05 -17.982  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) PCA_1  VslCh_ SmntC_ AdChn_ PCA_1:V PCA_1:S
+PCA_1        0.001                                            
+VisulChng_z  0.000  0.004                                     
+SmntcChng_z  0.000  0.002 -0.003                              
+AudioChng_z  0.000 -0.011  0.036  0.037                       
+PCA_1:VslC_  0.000 -0.001  0.010  0.003  0.015                
+PCA_1:SmnC_  0.000  0.004  0.003  0.011  0.006  0.001         
+PCA_1:AdCh_  0.000 -0.016  0.017  0.005 -0.031  0.049   0.038 
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+PCA_1                  0.0000558 0.0000558     1 285103   19.0904 1.247e-05 ***
+VisualChange_z         0.0116892 0.0116892     1 285100 3999.4676 < 2.2e-16 ***
+SemanticChange_z       0.0051900 0.0051900     1 285099 1775.7420 < 2.2e-16 ***
+AudioChange_z          0.0003764 0.0003764     1 285100  128.7775 < 2.2e-16 ***
+PCA_1:VisualChange_z   0.0000013 0.0000013     1 285099    0.4400    0.5071    
+PCA_1:SemanticChange_z 0.0000001 0.0000001     1 285099    0.0492    0.8245    
+PCA_1:AudioChange_z    0.0009450 0.0009450     1 285099  323.3443 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+ANALYSES FOR PCA_2 
+=============================================
+
+MODEL: PCA_2 × VisualChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_vis
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823605  -2823510   1411811  -2823623    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9990 -0.6639 -0.2692  0.4134  4.6025 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.618e-07 0.0006015
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                       Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)           2.321e-03  2.127e-04  8.002e+00  10.913  4.4e-06 ***
+VisualChange_z        2.019e-04  3.178e-06  2.851e+05  63.526  < 2e-16 ***
+PCA_2                 1.259e-05  3.513e-06  2.851e+05   3.584 0.000338 ***
+SemanticChange_z      1.303e-04  3.088e-06  2.851e+05  42.205  < 2e-16 ***
+AudioChange_z        -3.642e-05  3.047e-06  2.851e+05 -11.954  < 2e-16 ***
+VisualChange_z:PCA_2  6.712e-07  3.449e-06  2.851e+05   0.195 0.845713    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ PCA_2  SmntC_ AdChn_
+VisulChng_z  0.000                            
+PCA_2        0.000  0.000                     
+SmntcChng_z  0.000 -0.003 -0.002              
+AudioChng_z  0.000  0.036  0.003  0.037       
+VslC_:PCA_2  0.000 -0.011  0.003 -0.003 -0.005
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                        Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+VisualChange_z       0.0118085 0.0118085     1 285100 4035.5524 < 2.2e-16 ***
+PCA_2                0.0000376 0.0000376     1 285100   12.8455 0.0003383 ***
+SemanticChange_z     0.0052122 0.0052122     1 285099 1781.2901 < 2.2e-16 ***
+AudioChange_z        0.0004182 0.0004182     1 285100  142.9093 < 2.2e-16 ***
+VisualChange_z:PCA_2 0.0000001 0.0000001     1 285099    0.0379 0.8457132    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_2 × SemanticChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_sem
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823605  -2823510   1411812  -2823623    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9981 -0.6638 -0.2696  0.4136  4.6000 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.618e-07 0.0006015
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.127e-04  8.005e+00   10.91 4.38e-06 ***
+SemanticChange_z        1.303e-04  3.088e-06  2.851e+05   42.19  < 2e-16 ***
+PCA_2                   1.258e-05  3.513e-06  2.851e+05    3.58 0.000343 ***
+VisualChange_z          2.019e-04  3.178e-06  2.851e+05   63.53  < 2e-16 ***
+AudioChange_z          -3.644e-05  3.047e-06  2.851e+05  -11.96  < 2e-16 ***
+SemanticChange_z:PCA_2  2.926e-06  3.364e-06  2.851e+05    0.87 0.384499    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) SmntC_ PCA_2  VslCh_ AdChn_
+SmntcChng_z  0.000                            
+PCA_2        0.000 -0.002                     
+VisulChng_z  0.000 -0.003  0.000              
+AudioChng_z  0.000  0.037  0.003  0.036       
+SmnC_:PCA_2  0.000 -0.012 -0.004 -0.003 -0.007
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+SemanticChange_z       0.0052090 0.0052090     1 285099 1780.1882 < 2.2e-16 ***
+PCA_2                  0.0000375 0.0000375     1 285100   12.8189 0.0003432 ***
+VisualChange_z         0.0118095 0.0118095     1 285100 4035.9140 < 2.2e-16 ***
+AudioChange_z          0.0004185 0.0004185     1 285100  143.0258 < 2.2e-16 ***
+SemanticChange_z:PCA_2 0.0000022 0.0000022     1 285099    0.7563 0.3844989    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_2 × AudioChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_aud
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823652  -2823557   1411835  -2823670    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9815 -0.6655 -0.2697  0.4148  4.5914 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.618e-07 0.0006015
+ Residual              2.926e-06 0.0017104
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                      Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)          2.321e-03  2.127e-04  7.998e+00  10.914 4.41e-06 ***
+AudioChange_z       -3.624e-05  3.047e-06  2.851e+05 -11.896  < 2e-16 ***
+PCA_2                1.280e-05  3.513e-06  2.851e+05   3.645 0.000268 ***
+VisualChange_z       2.018e-04  3.178e-06  2.851e+05  63.503  < 2e-16 ***
+SemanticChange_z     1.302e-04  3.088e-06  2.851e+05  42.170  < 2e-16 ***
+AudioChange_z:PCA_2  2.286e-05  3.325e-06  2.851e+05   6.876 6.18e-12 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) AdChn_ PCA_2  VslCh_ SmntC_
+AudioChng_z  0.000                            
+PCA_2        0.000  0.003                     
+VisulChng_z  0.000  0.036  0.000              
+SmntcChng_z  0.000  0.037 -0.002 -0.003       
+AdCh_:PCA_2  0.000  0.008  0.009 -0.005 -0.006
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                       Sum Sq   Mean Sq NumDF  DenDF  F value    Pr(>F)    
+AudioChange_z       0.0004140 0.0004140     1 285100  141.518 < 2.2e-16 ***
+PCA_2               0.0000389 0.0000389     1 285100   13.285 0.0002676 ***
+VisualChange_z      0.0117978 0.0117978     1 285100 4032.571 < 2.2e-16 ***
+SemanticChange_z    0.0052027 0.0052027     1 285099 1778.320 < 2.2e-16 ***
+AudioChange_z:PCA_2 0.0001383 0.0001383     1 285099   47.274 6.184e-12 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_2 × All stimulus changes
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_all
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823649  -2823533   1411836  -2823671    285096 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9768 -0.6658 -0.2697  0.4146  4.5908 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.618e-07 0.0006015
+ Residual              2.926e-06 0.0017104
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.127e-04  7.992e+00  10.914 4.44e-06 ***
+PCA_2                   1.280e-05  3.513e-06  2.851e+05   3.643  0.00027 ***
+VisualChange_z          2.018e-04  3.178e-06  2.851e+05  63.490  < 2e-16 ***
+SemanticChange_z        1.302e-04  3.088e-06  2.851e+05  42.151  < 2e-16 ***
+AudioChange_z          -3.627e-05  3.047e-06  2.851e+05 -11.905  < 2e-16 ***
+PCA_2:VisualChange_z    1.416e-06  3.451e-06  2.851e+05   0.410  0.68146    
+PCA_2:SemanticChange_z  3.702e-06  3.366e-06  2.851e+05   1.100  0.27133    
+PCA_2:AudioChange_z     2.303e-05  3.329e-06  2.851e+05   6.918 4.59e-12 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) PCA_2  VslCh_ SmntC_ AdChn_ PCA_2:V PCA_2:S
+PCA_2        0.000                                            
+VisulChng_z  0.000  0.000                                     
+SmntcChng_z  0.000 -0.002 -0.003                              
+AudioChng_z  0.000  0.003  0.036  0.037                       
+PCA_2:VslC_  0.000  0.004 -0.011 -0.004 -0.005                
+PCA_2:SmnC_  0.000 -0.003 -0.004 -0.013 -0.007  0.001         
+PCA_2:AdCh_  0.000  0.009 -0.005 -0.006  0.008  0.031   0.033 
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+PCA_2                  0.0000388 0.0000388     1 285100   13.2699 0.0002698 ***
+VisualChange_z         0.0117929 0.0117929     1 285100 4030.9347 < 2.2e-16 ***
+SemanticChange_z       0.0051980 0.0051980     1 285099 1776.7353 < 2.2e-16 ***
+AudioChange_z          0.0004146 0.0004146     1 285100  141.7298 < 2.2e-16 ***
+PCA_2:VisualChange_z   0.0000005 0.0000005     1 285099    0.1685 0.6814610    
+PCA_2:SemanticChange_z 0.0000035 0.0000035     1 285099    1.2100 0.2713285    
+PCA_2:AudioChange_z    0.0001400 0.0001400     1 285099   47.8579 4.592e-12 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+ANALYSES FOR PCA_3 
+=============================================
+
+MODEL: PCA_3 × VisualChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_vis
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823603  -2823508   1411810  -2823621    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0041 -0.6640 -0.2693  0.4131  4.5993 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.616e-07 0.0006014
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                       Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)           2.321e-03  2.126e-04  7.993e+00  10.916 4.43e-06 ***
+VisualChange_z        2.019e-04  3.178e-06  2.851e+05  63.516  < 2e-16 ***
+PCA_3                -1.046e-05  3.564e-06  2.851e+05  -2.935  0.00334 ** 
+SemanticChange_z      1.304e-04  3.088e-06  2.851e+05  42.210  < 2e-16 ***
+AudioChange_z        -3.628e-05  3.047e-06  2.851e+05 -11.907  < 2e-16 ***
+VisualChange_z:PCA_3 -5.027e-06  3.474e-06  2.851e+05  -1.447  0.14792    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ PCA_3  SmntC_ AdChn_
+VisulChng_z  0.000                            
+PCA_3        0.000  0.002                     
+SmntcChng_z  0.000 -0.003  0.004              
+AudioChng_z  0.000  0.036 -0.018  0.037       
+VslC_:PCA_3  0.000  0.006  0.001 -0.007 -0.002
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                        Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+VisualChange_z       0.0118048 0.0118048     1 285100 4034.2762 < 2.2e-16 ***
+PCA_3                0.0000252 0.0000252     1 285103    8.6146  0.003335 ** 
+SemanticChange_z     0.0052135 0.0052135     1 285099 1781.6965 < 2.2e-16 ***
+AudioChange_z        0.0004148 0.0004148     1 285100  141.7655 < 2.2e-16 ***
+VisualChange_z:PCA_3 0.0000061 0.0000061     1 285099    2.0936  0.147916    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_3 × SemanticChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_sem
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823601  -2823505   1411809  -2823619    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9896 -0.6639 -0.2693  0.4134  4.6025 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.615e-07 0.0006012
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.126e-04  8.003e+00  10.918 4.38e-06 ***
+SemanticChange_z        1.303e-04  3.089e-06  2.851e+05  42.199  < 2e-16 ***
+PCA_3                  -1.045e-05  3.564e-06  2.851e+05  -2.933  0.00335 ** 
+VisualChange_z          2.019e-04  3.178e-06  2.851e+05  63.522  < 2e-16 ***
+AudioChange_z          -3.629e-05  3.047e-06  2.851e+05 -11.910  < 2e-16 ***
+SemanticChange_z:PCA_3  4.753e-07  3.391e-06  2.851e+05   0.140  0.88853    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) SmntC_ PCA_3  VslCh_ AdChn_
+SmntcChng_z  0.000                            
+PCA_3        0.000  0.004                     
+VisulChng_z  0.000 -0.003  0.002              
+AudioChng_z  0.000  0.037 -0.018  0.036       
+SmnC_:PCA_3  0.000  0.014  0.000 -0.008 -0.004
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+SemanticChange_z       0.0052107 0.0052107     1 285099 1780.7253 < 2.2e-16 ***
+PCA_3                  0.0000252 0.0000252     1 285103    8.6040  0.003355 ** 
+VisualChange_z         0.0118071 0.0118071     1 285100 4035.0242 < 2.2e-16 ***
+AudioChange_z          0.0004151 0.0004151     1 285100  141.8511 < 2.2e-16 ***
+SemanticChange_z:PCA_3 0.0000001 0.0000001     1 285099    0.0196  0.888531    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_3 × AudioChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_aud
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823608  -2823513   1411813  -2823626    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9983 -0.6636 -0.2686  0.4131  4.6067 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.617e-07 0.0006014
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                      Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)          2.321e-03  2.127e-04  7.995e+00  10.914 4.42e-06 ***
+AudioChange_z       -3.641e-05  3.048e-06  2.851e+05 -11.949  < 2e-16 ***
+PCA_3               -1.037e-05  3.564e-06  2.851e+05  -2.909  0.00362 ** 
+VisualChange_z       2.019e-04  3.178e-06  2.851e+05  63.519  < 2e-16 ***
+SemanticChange_z     1.303e-04  3.088e-06  2.851e+05  42.188  < 2e-16 ***
+AudioChange_z:PCA_3  8.927e-06  3.362e-06  2.851e+05   2.656  0.00792 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) AdChn_ PCA_3  VslCh_ SmntC_
+AudioChng_z  0.000                            
+PCA_3        0.000 -0.018                     
+VisulChng_z  0.000  0.036  0.002              
+SmntcChng_z  0.000  0.037  0.004 -0.003       
+AdCh_:PCA_3  0.000 -0.015  0.009 -0.002 -0.005
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                       Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+AudioChange_z       0.0004177 0.0004177     1 285100  142.7667 < 2.2e-16 ***
+PCA_3               0.0000248 0.0000248     1 285103    8.4652  0.003620 ** 
+VisualChange_z      0.0118056 0.0118056     1 285100 4034.6300 < 2.2e-16 ***
+SemanticChange_z    0.0052080 0.0052080     1 285099 1779.8515 < 2.2e-16 ***
+AudioChange_z:PCA_3 0.0000206 0.0000206     1 285099    7.0522  0.007917 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_3 × All stimulus changes
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_all
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823605  -2823489   1411814  -2823627    285096 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0113 -0.6639 -0.2693  0.4132  4.6049 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.617e-07 0.0006014
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.127e-04  8.003e+00  10.914 4.39e-06 ***
+PCA_3                  -1.038e-05  3.564e-06  2.851e+05  -2.911  0.00360 ** 
+VisualChange_z          2.018e-04  3.178e-06  2.851e+05  63.507  < 2e-16 ***
+SemanticChange_z        1.303e-04  3.089e-06  2.851e+05  42.196  < 2e-16 ***
+AudioChange_z          -3.641e-05  3.048e-06  2.851e+05 -11.946  < 2e-16 ***
+PCA_3:VisualChange_z   -4.725e-06  3.476e-06  2.851e+05  -1.359  0.17405    
+PCA_3:SemanticChange_z  7.867e-07  3.393e-06  2.851e+05   0.232  0.81664    
+PCA_3:AudioChange_z     8.794e-06  3.365e-06  2.851e+05   2.613  0.00896 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) PCA_3  VslCh_ SmntC_ AdChn_ PCA_3:V PCA_3:S
+PCA_3        0.000                                            
+VisulChng_z  0.000  0.002                                     
+SmntcChng_z  0.000  0.004 -0.003                              
+AudioChng_z  0.000 -0.018  0.036  0.037                       
+PCA_3:VslC_  0.000  0.002  0.006 -0.007 -0.003                
+PCA_3:SmnC_  0.000  0.000 -0.008  0.014 -0.005 -0.009         
+PCA_3:AdCh_  0.000  0.009 -0.003 -0.005 -0.015  0.034   0.029 
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+PCA_3                  0.0000248 0.0000248     1 285103    8.4767  0.003598 ** 
+VisualChange_z         0.0118011 0.0118011     1 285100 4033.1163 < 2.2e-16 ***
+SemanticChange_z       0.0052100 0.0052100     1 285099 1780.5379 < 2.2e-16 ***
+AudioChange_z          0.0004176 0.0004176     1 285100  142.7027 < 2.2e-16 ***
+PCA_3:VisualChange_z   0.0000054 0.0000054     1 285099    1.8478  0.174045    
+PCA_3:SemanticChange_z 0.0000002 0.0000002     1 285099    0.0538  0.816641    
+PCA_3:AudioChange_z    0.0000200 0.0000200     1 285099    6.8304  0.008963 ** 
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+ANALYSES FOR PCA_4 
+=============================================
+
+MODEL: PCA_4 × VisualChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_vis
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823598  -2823503   1411808  -2823616    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9941 -0.6640 -0.2693  0.4134  4.5994 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.622e-07 0.0006018
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                       Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)           2.321e-03  2.128e-04  7.996e+00  10.908 4.44e-06 ***
+VisualChange_z        2.019e-04  3.178e-06  2.851e+05  63.531  < 2e-16 ***
+PCA_4                 8.978e-06  3.541e-06  2.851e+05   2.535   0.0112 *  
+SemanticChange_z      1.304e-04  3.088e-06  2.851e+05  42.219  < 2e-16 ***
+AudioChange_z        -3.652e-05  3.047e-06  2.851e+05 -11.986  < 2e-16 ***
+VisualChange_z:PCA_4  1.259e-06  3.476e-06  2.851e+05   0.362   0.7173    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ PCA_4  SmntC_ AdChn_
+VisulChng_z  0.000                            
+PCA_4        0.000  0.001                     
+SmntcChng_z  0.000 -0.003  0.002              
+AudioChng_z  0.000  0.036 -0.009  0.037       
+VslC_:PCA_4  0.000 -0.004 -0.010  0.004  0.002
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                        Sum Sq   Mean Sq NumDF  DenDF   F value  Pr(>F)    
+VisualChange_z       0.0118107 0.0118107     1 285100 4036.2388 < 2e-16 ***
+PCA_4                0.0000188 0.0000188     1 285100    6.4284 0.01123 *  
+SemanticChange_z     0.0052157 0.0052157     1 285099 1782.4409 < 2e-16 ***
+AudioChange_z        0.0004204 0.0004204     1 285100  143.6753 < 2e-16 ***
+VisualChange_z:PCA_4 0.0000004 0.0000004     1 285099    0.1311 0.71728    
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_4 × SemanticChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_sem
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823614  -2823519   1411816  -2823632    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9958 -0.6634 -0.2697  0.4133  4.5933 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.620e-07 0.0006016
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.127e-04  7.997e+00  10.911 4.42e-06 ***
+SemanticChange_z        1.304e-04  3.088e-06  2.851e+05  42.236  < 2e-16 ***
+PCA_4                   8.854e-06  3.541e-06  2.851e+05   2.500   0.0124 *  
+VisualChange_z          2.020e-04  3.178e-06  2.851e+05  63.549  < 2e-16 ***
+AudioChange_z          -3.651e-05  3.047e-06  2.851e+05 -11.983  < 2e-16 ***
+SemanticChange_z:PCA_4  1.316e-05  3.366e-06  2.851e+05   3.908 9.31e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) SmntC_ PCA_4  VslCh_ AdChn_
+SmntcChng_z  0.000                            
+PCA_4        0.000  0.002                     
+VisulChng_z  0.000 -0.003  0.001              
+AudioChng_z  0.000  0.037 -0.009  0.036       
+SmnC_:PCA_4  0.000  0.004 -0.010  0.004  0.001
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+SemanticChange_z       0.0052196 0.0052196     1 285099 1783.8661 < 2.2e-16 ***
+PCA_4                  0.0000183 0.0000183     1 285100    6.2522    0.0124 *  
+VisualChange_z         0.0118168 0.0118168     1 285100 4038.5201 < 2.2e-16 ***
+AudioChange_z          0.0004202 0.0004202     1 285100  143.5955 < 2.2e-16 ***
+SemanticChange_z:PCA_4 0.0000447 0.0000447     1 285099   15.2727 9.307e-05 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_4 × AudioChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_aud
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823604  -2823509   1411811  -2823622    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-1.9984 -0.6638 -0.2688  0.4135  4.6044 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.622e-07 0.0006018
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                      Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)          2.321e-03  2.128e-04  7.995e+00  10.908 4.44e-06 ***
+AudioChange_z       -3.638e-05  3.047e-06  2.851e+05 -11.939  < 2e-16 ***
+PCA_4                9.006e-06  3.541e-06  2.851e+05   2.544   0.0110 *  
+VisualChange_z       2.019e-04  3.178e-06  2.851e+05  63.532  < 2e-16 ***
+SemanticChange_z     1.304e-04  3.088e-06  2.851e+05  42.218  < 2e-16 ***
+AudioChange_z:PCA_4 -7.798e-06  3.344e-06  2.851e+05  -2.332   0.0197 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) AdChn_ PCA_4  VslCh_ SmntC_
+AudioChng_z  0.000                            
+PCA_4        0.000 -0.009                     
+VisulChng_z  0.000  0.036  0.001              
+SmntcChng_z  0.000  0.037  0.002 -0.003       
+AdCh_:PCA_4  0.000 -0.020 -0.002  0.001  0.000
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                       Sum Sq   Mean Sq NumDF  DenDF   F value  Pr(>F)    
+AudioChange_z       0.0004171 0.0004171     1 285100  142.5365 < 2e-16 ***
+PCA_4               0.0000189 0.0000189     1 285100    6.4702 0.01097 *  
+VisualChange_z      0.0118107 0.0118107     1 285100 4036.2908 < 2e-16 ***
+SemanticChange_z    0.0052155 0.0052155     1 285099 1782.3854 < 2e-16 ***
+AudioChange_z:PCA_4 0.0000159 0.0000159     1 285099    5.4372 0.01971 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_4 × All stimulus changes
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_all
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823615  -2823498   1411818  -2823637    285096 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0066 -0.6637 -0.2689  0.4145  4.5905 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.620e-07 0.0006016
+ Residual              2.926e-06 0.0017105
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.127e-04  7.996e+00  10.911 4.43e-06 ***
+PCA_4                   8.862e-06  3.541e-06  2.851e+05   2.503 0.012328 *  
+VisualChange_z          2.019e-04  3.178e-06  2.851e+05  63.546  < 2e-16 ***
+SemanticChange_z        1.304e-04  3.088e-06  2.851e+05  42.237  < 2e-16 ***
+AudioChange_z          -3.638e-05  3.047e-06  2.851e+05 -11.937  < 2e-16 ***
+PCA_4:VisualChange_z    1.006e-06  3.478e-06  2.851e+05   0.289 0.772327    
+PCA_4:SemanticChange_z  1.291e-05  3.368e-06  2.851e+05   3.832 0.000127 ***
+PCA_4:AudioChange_z    -7.330e-06  3.348e-06  2.851e+05  -2.189 0.028574 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) PCA_4  VslCh_ SmntC_ AdChn_ PCA_4:V PCA_4:S
+PCA_4        0.000                                            
+VisulChng_z  0.000  0.001                                     
+SmntcChng_z  0.000  0.002 -0.003                              
+AudioChng_z  0.000 -0.009  0.036  0.037                       
+PCA_4:VslC_  0.000 -0.010 -0.004  0.004  0.001                
+PCA_4:SmnC_  0.000 -0.010  0.004  0.004  0.000  0.003         
+PCA_4:AdCh_  0.000 -0.003  0.001  0.000 -0.020  0.036   0.034 
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+PCA_4                  0.0000183 0.0000183     1 285100    6.2632  0.012328 *  
+VisualChange_z         0.0118152 0.0118152     1 285100 4038.0593 < 2.2e-16 ***
+SemanticChange_z       0.0052197 0.0052197     1 285099 1783.9367 < 2.2e-16 ***
+AudioChange_z          0.0004169 0.0004169     1 285100  142.4927 < 2.2e-16 ***
+PCA_4:VisualChange_z   0.0000002 0.0000002     1 285099    0.0837  0.772327    
+PCA_4:SemanticChange_z 0.0000430 0.0000430     1 285099   14.6861  0.000127 ***
+PCA_4:AudioChange_z    0.0000140 0.0000140     1 285099    4.7932  0.028574 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+ANALYSES FOR PCA_5 
+=============================================
+
+MODEL: PCA_5 × VisualChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_vis
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823612  -2823517   1411815  -2823630    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0150 -0.6645 -0.2699  0.4138  4.6010 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.596e-07 0.0005997
+ Residual              2.926e-06 0.0017106
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                       Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)           2.321e-03  2.121e-04  7.998e+00  10.943 4.32e-06 ***
+VisualChange_z        2.017e-04  3.178e-06  2.851e+05  63.465  < 2e-16 ***
+PCA_5                -1.499e-05  3.804e-06  2.851e+05  -3.942 8.09e-05 ***
+SemanticChange_z      1.309e-04  3.091e-06  2.851e+05  42.362  < 2e-16 ***
+AudioChange_z        -3.689e-05  3.049e-06  2.851e+05 -12.097  < 2e-16 ***
+VisualChange_z:PCA_5 -7.077e-06  3.465e-06  2.851e+05  -2.043   0.0411 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ PCA_5  SmntC_ AdChn_
+VisulChng_z  0.000                            
+PCA_5        0.001  0.016                     
+SmntcChng_z  0.000 -0.003 -0.035              
+AudioChng_z  0.000  0.037  0.041  0.036       
+VslC_:PCA_5  0.000 -0.002  0.001 -0.024 -0.009
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                        Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+VisualChange_z       0.0117854 0.0117854     1 285100 4027.7849 < 2.2e-16 ***
+PCA_5                0.0000455 0.0000455     1 285103   15.5381 8.088e-05 ***
+SemanticChange_z     0.0052509 0.0052509     1 285099 1794.5412 < 2.2e-16 ***
+AudioChange_z        0.0004282 0.0004282     1 285100  146.3468 < 2.2e-16 ***
+VisualChange_z:PCA_5 0.0000122 0.0000122     1 285099    4.1719    0.0411 *  
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_5 × SemanticChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_sem
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823738  -2823643   1411878  -2823756    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0123 -0.6673 -0.2694  0.4136  4.6154 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.577e-07 0.0005981
+ Residual              2.925e-06 0.0017102
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.115e-04  8.002e+00  10.974 4.22e-06 ***
+SemanticChange_z        1.335e-04  3.099e-06  2.851e+05  43.088  < 2e-16 ***
+PCA_5                  -1.535e-05  3.803e-06  2.851e+05  -4.037 5.42e-05 ***
+VisualChange_z          2.026e-04  3.179e-06  2.851e+05  63.735  < 2e-16 ***
+AudioChange_z          -3.683e-05  3.048e-06  2.851e+05 -12.082  < 2e-16 ***
+SemanticChange_z:PCA_5 -3.857e-05  3.370e-06  2.851e+05 -11.443  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) SmntC_ PCA_5  VslCh_ AdChn_
+SmntcChng_z  0.000                            
+PCA_5        0.001 -0.036                     
+VisulChng_z  0.000 -0.002  0.016              
+AudioChng_z  0.000  0.036  0.041  0.037       
+SmnC_:PCA_5  0.000 -0.077  0.008 -0.024 -0.003
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF  F value    Pr(>F)    
+SemanticChange_z       0.0054299 0.0054299     1 285099 1856.546 < 2.2e-16 ***
+PCA_5                  0.0000477 0.0000477     1 285103   16.296 5.419e-05 ***
+VisualChange_z         0.0118809 0.0118809     1 285100 4062.199 < 2.2e-16 ***
+AudioChange_z          0.0004270 0.0004270     1 285100  145.981 < 2.2e-16 ***
+SemanticChange_z:PCA_5 0.0003830 0.0003830     1 285099  130.937 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_5 × AudioChange
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_aud
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823715  -2823620   1411866  -2823733    285098 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0272 -0.6628 -0.2684  0.4167  4.6154 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.570e-07 0.0005975
+ Residual              2.925e-06 0.0017103
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                      Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)          2.321e-03  2.113e-04  8.000e+00   10.98 4.19e-06 ***
+AudioChange_z       -3.575e-05  3.051e-06  2.851e+05  -11.72  < 2e-16 ***
+PCA_5               -1.529e-05  3.804e-06  2.851e+05   -4.02 5.81e-05 ***
+VisualChange_z       2.014e-04  3.178e-06  2.851e+05   63.39  < 2e-16 ***
+SemanticChange_z     1.309e-04  3.090e-06  2.851e+05   42.37  < 2e-16 ***
+AudioChange_z:PCA_5  3.416e-05  3.298e-06  2.851e+05   10.36  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) AdChn_ PCA_5  VslCh_ SmntC_
+AudioChng_z  0.000                            
+PCA_5        0.001  0.040                     
+VisulChng_z  0.000  0.037  0.016              
+SmntcChng_z  0.000  0.036 -0.035 -0.004       
+AdCh_:PCA_5  0.000  0.038 -0.008 -0.008  0.003
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                       Sum Sq   Mean Sq NumDF  DenDF  F value    Pr(>F)    
+AudioChange_z       0.0004017 0.0004017     1 285100  137.338 < 2.2e-16 ***
+PCA_5               0.0000473 0.0000473     1 285103   16.164  5.81e-05 ***
+VisualChange_z      0.0117538 0.0117538     1 285100 4018.412 < 2.2e-16 ***
+SemanticChange_z    0.0052499 0.0052499     1 285099 1794.857 < 2.2e-16 ***
+AudioChange_z:PCA_5 0.0003137 0.0003137     1 285100  107.246 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+MODEL: PCA_5 × All stimulus changes
+---------------------------------------------
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: f_all
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ -2823837  -2823721   1411930  -2823859    285096 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-2.0583 -0.6641 -0.2694  0.4156  4.5996 
+
+Random effects:
+ Groups    Name        Variance  Std.Dev. 
+ idno      (Intercept) 0.000e+00 0.0000000
+ VideoName (Intercept) 3.554e-07 0.0005962
+ Residual              2.924e-06 0.0017099
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                         Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)             2.321e-03  2.108e-04  7.996e+00  11.009 4.14e-06 ***
+PCA_5                  -1.565e-05  3.803e-06  2.851e+05  -4.114 3.88e-05 ***
+VisualChange_z          2.023e-04  3.178e-06  2.851e+05  63.664  < 2e-16 ***
+SemanticChange_z        1.336e-04  3.099e-06  2.851e+05  43.127  < 2e-16 ***
+AudioChange_z          -3.565e-05  3.050e-06  2.851e+05 -11.687  < 2e-16 ***
+PCA_5:VisualChange_z   -5.109e-06  3.466e-06  2.851e+05  -1.474     0.14    
+PCA_5:SemanticChange_z -3.750e-05  3.372e-06  2.851e+05 -11.120  < 2e-16 ***
+PCA_5:AudioChange_z     3.296e-05  3.300e-06  2.851e+05   9.986  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) PCA_5  VslCh_ SmntC_ AdChn_ PCA_5:V PCA_5:S
+PCA_5        0.001                                            
+VisulChng_z  0.000  0.016                                     
+SmntcChng_z  0.000 -0.036 -0.002                              
+AudioChng_z  0.000  0.040  0.037  0.036                       
+PCA_5:VslC_  0.000  0.001 -0.002 -0.022 -0.008                
+PCA_5:SmnC_  0.000  0.008 -0.025 -0.076 -0.002 -0.021         
+PCA_5:AdCh_  0.000 -0.008 -0.008  0.000  0.037  0.031   0.028 
+optimizer (nloptwrap) convergence code: 0 (OK)
+boundary (singular) fit: see help('isSingular')
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                          Sum Sq   Mean Sq NumDF  DenDF   F value    Pr(>F)    
+PCA_5                  0.0000495 0.0000495     1 285103   16.9283 3.883e-05 ***
+VisualChange_z         0.0118498 0.0118498     1 285100 4053.0483 < 2.2e-16 ***
+SemanticChange_z       0.0054379 0.0054379     1 285099 1859.9537 < 2.2e-16 ***
+AudioChange_z          0.0003993 0.0003993     1 285100  136.5877 < 2.2e-16 ***
+PCA_5:VisualChange_z   0.0000064 0.0000064     1 285099    2.1728    0.1405    
+PCA_5:SemanticChange_z 0.0003616 0.0003616     1 285099  123.6637 < 2.2e-16 ***
+PCA_5:AudioChange_z    0.0002915 0.0002915     1 285100   99.7108 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+

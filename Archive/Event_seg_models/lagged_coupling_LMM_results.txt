@@ -1,0 +1,15 @@
+             Mixed Linear Model Regression Results
+===============================================================
+Model:              MixedLM   Dependent Variable:   KDE_density
+No. Observations:   290439    Method:               REML       
+No. Groups:         226       Scale:                0.0000     
+Min. group size:    835       Log-Likelihood:       inf        
+Max. group size:    1782      Converged:            Yes        
+Mean group size:    1285.1                                     
+---------------------------------------------------------------
+                      Coef.  Std.Err.   z   P>|z| [0.025 0.975]
+---------------------------------------------------------------
+Intercept             -0.000                                   
+pca_grad_dot_all_lag1  0.000    0.000 0.454 0.650 -0.000  0.000
+Group Var              0.000                                   
+===============================================================

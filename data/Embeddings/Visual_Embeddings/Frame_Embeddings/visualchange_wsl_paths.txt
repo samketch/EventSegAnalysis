@@ -1,0 +1,8 @@
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/12_years_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/500Days_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/backToFuture_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/c4_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/lms_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/prestige_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/pulpFiction_visualchange.txt
+/mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/data/Embeddings/Visual_Embeddings/Frame_Embeddings/shawshank_visualchange.txt

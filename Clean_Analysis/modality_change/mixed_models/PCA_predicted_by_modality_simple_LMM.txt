@@ -1,0 +1,245 @@
+PCA predicted by stimulus modality change
+========================================
+
+Rows: 292221 
+Participants: 226 
+Videos: 8 
+
+=============================================
+OUTCOME: PCA_1 
+=============================================
+
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: as.formula(formula_str)
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ 580968.8  581042.7 -290477.4  580954.8    285100 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.0541 -0.6154 -0.0606  0.5510  5.3677 
+
+Random effects:
+ Groups    Name        Variance Std.Dev.
+ idno      (Intercept) 0.39717  0.6302  
+ VideoName (Intercept) 0.03421  0.1850  
+ Residual              0.44668  0.6683  
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                   Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)      -5.112e-02  7.844e-02  1.474e+01  -0.652 0.524637    
+VisualChange_z   -4.423e-03  1.242e-03  2.849e+05  -3.562 0.000369 ***
+SemanticChange_z -2.505e-03  1.207e-03  2.849e+05  -2.076 0.037915 *  
+AudioChange_z     1.063e-02  1.191e-03  2.849e+05   8.930  < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ SmntC_
+VisulChng_z  0.000              
+SmntcChng_z  0.000 -0.003       
+AudioChng_z  0.000  0.036  0.037
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                 Sum Sq Mean Sq NumDF  DenDF F value    Pr(>F)    
+VisualChange_z    5.666   5.666     1 284877 12.6855 0.0003686 ***
+SemanticChange_z  1.925   1.925     1 284876  4.3088 0.0379155 *  
+AudioChange_z    35.618  35.618     1 284877 79.7384 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+OUTCOME: PCA_2 
+=============================================
+
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: as.formula(formula_str)
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ 506373.7  506447.6 -253179.8  506359.7    285100 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.6572 -0.5902 -0.0179  0.5749  5.7107 
+
+Random effects:
+ Groups    Name        Variance Std.Dev.
+ idno      (Intercept) 0.5137   0.7167  
+ VideoName (Intercept) 0.0107   0.1034  
+ Residual              0.3437   0.5863  
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                   Estimate Std. Error         df t value Pr(>|t|)   
+(Intercept)       7.581e-03  6.077e-02  4.701e+01   0.125  0.90125   
+VisualChange_z   -8.307e-04  1.089e-03  2.849e+05  -0.763  0.44572   
+SemanticChange_z  1.508e-03  1.059e-03  2.849e+05   1.425  0.15428   
+AudioChange_z    -2.897e-03  1.045e-03  2.849e+05  -2.773  0.00555 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ SmntC_
+VisulChng_z  0.000              
+SmntcChng_z  0.000 -0.003       
+AudioChng_z  0.000  0.036  0.037
+optimizer (nloptwrap) convergence code: 0 (OK)
+Model failed to converge with max|grad| = 0.0178667 (tol = 0.002, component 1)
+
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                  Sum Sq Mean Sq NumDF  DenDF F value  Pr(>F)   
+VisualChange_z   0.19987 0.19987     1 284880  0.5815 0.44572   
+SemanticChange_z 0.69756 0.69756     1 284876  2.0295 0.15428   
+AudioChange_z    2.64358 2.64358     1 284878  7.6911 0.00555 **
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+OUTCOME: PCA_3 
+=============================================
+
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: as.formula(formula_str)
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ 596015.0  596088.9 -298000.5  596001.0    285100 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.7277 -0.6539 -0.0393  0.6113  5.1096 
+
+Random effects:
+ Groups    Name        Variance Std.Dev.
+ idno      (Intercept) 0.33947  0.5826  
+ VideoName (Intercept) 0.02781  0.1668  
+ Residual              0.47097  0.6863  
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                   Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)      -1.341e-02  7.126e-02  1.610e+01  -0.188   0.8531    
+VisualChange_z   -1.439e-03  1.275e-03  2.849e+05  -1.129   0.2591    
+SemanticChange_z -2.888e-03  1.239e-03  2.849e+05  -2.331   0.0198 *  
+AudioChange_z     1.598e-02  1.223e-03  2.849e+05  13.069   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ SmntC_
+VisulChng_z  0.000              
+SmntcChng_z  0.000 -0.003       
+AudioChng_z  0.000  0.036  0.037
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                 Sum Sq Mean Sq NumDF  DenDF  F value  Pr(>F)    
+VisualChange_z    0.600   0.600     1 284878   1.2737 0.25907    
+SemanticChange_z  2.559   2.559     1 284876   5.4328 0.01976 *  
+AudioChange_z    80.445  80.445     1 284877 170.8076 < 2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+OUTCOME: PCA_4 
+=============================================
+
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: as.formula(formula_str)
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ 599660.5  599734.4 -299823.2  599646.5    285100 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.3764 -0.6233 -0.0196  0.5919  6.4462 
+
+Random effects:
+ Groups    Name        Variance Std.Dev.
+ idno      (Intercept) 0.351677 0.59302 
+ VideoName (Intercept) 0.005631 0.07504 
+ Residual              0.477039 0.69068 
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                   Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)       4.622e-04  4.805e-02  6.008e+01   0.010    0.992    
+VisualChange_z   -1.204e-03  1.283e-03  2.849e+05  -0.938    0.348    
+SemanticChange_z -1.226e-03  1.247e-03  2.849e+05  -0.983    0.326    
+AudioChange_z     7.487e-03  1.231e-03  2.849e+05   6.083 1.18e-09 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ SmntC_
+VisulChng_z  0.000              
+SmntcChng_z  0.000 -0.003       
+AudioChng_z  0.000  0.036  0.037
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                  Sum Sq Mean Sq NumDF  DenDF F value    Pr(>F)    
+VisualChange_z    0.4200  0.4200     1 284882  0.8804    0.3481    
+SemanticChange_z  0.4611  0.4611     1 284877  0.9666    0.3255    
+AudioChange_z    17.6544 17.6544     1 284882 37.0083 1.178e-09 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+
+=============================================
+OUTCOME: PCA_5 
+=============================================
+
+Linear mixed model fit by maximum likelihood . t-tests use Satterthwaite's
+  method [lmerModLmerTest]
+Formula: as.formula(formula_str)
+   Data: df
+
+      AIC       BIC    logLik -2*log(L)  df.resid 
+ 613623.9  613697.8 -306804.9  613609.9    285100 
+
+Scaled residuals: 
+    Min      1Q  Median      3Q     Max 
+-4.3835 -0.6505  0.0208  0.6678  4.2202 
+
+Random effects:
+ Groups    Name        Variance Std.Dev.
+ idno      (Intercept) 0.2107   0.4590  
+ VideoName (Intercept) 0.1526   0.3906  
+ Residual              0.5012   0.7079  
+Number of obs: 285107, groups:  idno, 226; VideoName, 8
+
+Fixed effects:
+                   Estimate Std. Error         df t value Pr(>|t|)    
+(Intercept)      -3.903e-02  1.417e-01  8.832e+00  -0.275    0.789    
+VisualChange_z   -1.380e-02  1.315e-03  2.849e+05 -10.490   <2e-16 ***
+SemanticChange_z  2.853e-02  1.278e-03  2.849e+05  22.315   <2e-16 ***
+AudioChange_z    -3.272e-02  1.261e-03  2.849e+05 -25.942   <2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+Correlation of Fixed Effects:
+            (Intr) VslCh_ SmntC_
+VisulChng_z  0.000              
+SmntcChng_z  0.000 -0.003       
+AudioChng_z  0.000  0.036  0.037
+
+Type III Analysis of Variance Table with Satterthwaite's method
+                 Sum Sq Mean Sq NumDF  DenDF F value    Pr(>F)    
+VisualChange_z    55.15   55.15     1 284876  110.05 < 2.2e-16 ***
+SemanticChange_z 249.55  249.55     1 284876  497.94 < 2.2e-16 ***
+AudioChange_z    337.28  337.28     1 284876  673.00 < 2.2e-16 ***
+---
+Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+
+

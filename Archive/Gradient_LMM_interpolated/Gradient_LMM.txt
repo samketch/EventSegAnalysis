@@ -1,0 +1,125 @@
+gradient_1
+                       Mixed Linear Model Regression Results
+====================================================================================
+Model:                      MixedLM          Dependent Variable:          gradient_1
+No. Observations:           292221           Method:                      REML      
+No. Groups:                 226              Scale:                       0.0318    
+Min. group size:            845              Log-Likelihood:              88402.6449
+Max. group size:            1788             Converged:                   Yes       
+Mean group size:            1293.0                                                  
+------------------------------------------------------------------------------------
+                                          Coef.  Std.Err.   z    P>|z| [0.025 0.975]
+------------------------------------------------------------------------------------
+Intercept                                 -0.008    0.006 -1.277 0.202 -0.020  0.004
+C(VideoName)[T.Movie Task-c4]              0.032    0.008  3.800 0.000  0.016  0.049
+C(VideoName)[T.Movie Task-lms]            -0.029    0.008 -3.406 0.001 -0.045 -0.012
+C(VideoName)[T.Movie Task-summer]         -0.050    0.008 -5.902 0.000 -0.066 -0.033
+C(VideoName)[T.back to the future_6m.mp4]  0.042    0.002 23.354 0.000  0.039  0.046
+C(VideoName)[T.pulp_fiction_6m.mp4]       -0.006    0.002 -3.399 0.001 -0.010 -0.003
+C(VideoName)[T.shawshank clip_6m.mp4]      0.021    0.002 11.748 0.000  0.018  0.025
+C(VideoName)[T.the_prestige_6m.mp4]        0.036    0.002 19.936 0.000  0.033  0.040
+KDE_density                                0.446    0.193  2.314 0.021  0.068  0.823
+Group Var                                  0.004    0.002                           
+====================================================================================
+
+
+gradient_2
+                           Mixed Linear Model Regression Results
+============================================================================================
+Model:                        MixedLM             Dependent Variable:             gradient_2
+No. Observations:             292221              Method:                         REML      
+No. Groups:                   226                 Scale:                          0.0407    
+Min. group size:              845                 Log-Likelihood:                 inf       
+Max. group size:              1788                Converged:                      Yes       
+Mean group size:              1293.0                                                        
+--------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.   z    P>|z|   [0.025     0.975] 
+--------------------------------------------------------------------------------------------
+Intercept                                  0.022 16764.220  0.000 1.000 -32857.246 32857.290
+C(VideoName)[T.Movie Task-c4]              0.032 16921.322  0.000 1.000 -33165.151 33165.214
+C(VideoName)[T.Movie Task-lms]            -0.053 16921.322 -0.000 1.000 -33165.236 33165.130
+C(VideoName)[T.Movie Task-summer]          0.024 16921.322  0.000 1.000 -33165.159 33165.206
+C(VideoName)[T.back to the future_6m.mp4]  0.011     0.002  5.265 0.000      0.007     0.015
+C(VideoName)[T.pulp_fiction_6m.mp4]        0.029     0.002 14.340 0.000      0.025     0.033
+C(VideoName)[T.shawshank clip_6m.mp4]      0.009     0.002  4.608 0.000      0.005     0.014
+C(VideoName)[T.the_prestige_6m.mp4]        0.086     0.002 42.015 0.000      0.082     0.090
+KDE_density                                0.296     0.218  1.356 0.175     -0.132     0.723
+Group Var                                  0.000                                            
+============================================================================================
+
+
+gradient_3
+                           Mixed Linear Model Regression Results
+============================================================================================
+Model:                        MixedLM             Dependent Variable:             gradient_3
+No. Observations:             292221              Method:                         REML      
+No. Groups:                   226                 Scale:                          0.0315    
+Min. group size:              845                 Log-Likelihood:                 inf       
+Max. group size:              1788                Converged:                      Yes       
+Mean group size:              1293.0                                                        
+--------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.   z    P>|z|   [0.025     0.975] 
+--------------------------------------------------------------------------------------------
+Intercept                                  0.031 14205.643  0.000 1.000 -27842.517 27842.580
+C(VideoName)[T.Movie Task-c4]             -0.018 15446.983 -0.000 1.000 -30275.549 30275.513
+C(VideoName)[T.Movie Task-lms]            -0.008 15446.983 -0.000 1.000 -30275.539 30275.523
+C(VideoName)[T.Movie Task-summer]          0.029 15446.983  0.000 1.000 -30275.502 30275.560
+C(VideoName)[T.back to the future_6m.mp4] -0.002     0.002 -1.337 0.181     -0.006     0.001
+C(VideoName)[T.pulp_fiction_6m.mp4]        0.038     0.002 20.831 0.000      0.034     0.041
+C(VideoName)[T.shawshank clip_6m.mp4]      0.018     0.002 10.125 0.000      0.015     0.022
+C(VideoName)[T.the_prestige_6m.mp4]        0.059     0.002 32.415 0.000      0.055     0.062
+KDE_density                                1.169     0.192  6.100 0.000      0.793     1.545
+Group Var                                  0.000                                            
+============================================================================================
+
+
+gradient_4
+                            Mixed Linear Model Regression Results
+=============================================================================================
+Model:                         MixedLM             Dependent Variable:             gradient_4
+No. Observations:              292221              Method:                         REML      
+No. Groups:                    226                 Scale:                          0.0236    
+Min. group size:               845                 Log-Likelihood:                 inf       
+Max. group size:               1788                Converged:                      Yes       
+Mean group size:               1293.0                                                        
+---------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.    z    P>|z|   [0.025     0.975] 
+---------------------------------------------------------------------------------------------
+Intercept                                 -0.019 12287.922  -0.000 1.000 -24083.904 24083.866
+C(VideoName)[T.Movie Task-c4]             -0.002 13377.480  -0.000 1.000 -26219.381 26219.377
+C(VideoName)[T.Movie Task-lms]            -0.013 13377.480  -0.000 1.000 -26219.392 26219.366
+C(VideoName)[T.Movie Task-summer]          0.013 13377.480   0.000 1.000 -26219.366 26219.392
+C(VideoName)[T.back to the future_6m.mp4] -0.042     0.002 -26.640 0.000     -0.045    -0.039
+C(VideoName)[T.pulp_fiction_6m.mp4]       -0.024     0.002 -15.543 0.000     -0.027    -0.021
+C(VideoName)[T.shawshank clip_6m.mp4]     -0.001     0.002  -0.542 0.588     -0.004     0.002
+C(VideoName)[T.the_prestige_6m.mp4]       -0.030     0.002 -19.180 0.000     -0.033    -0.027
+KDE_density                               -3.118     0.166 -18.795 0.000     -3.443    -2.793
+Group Var                                  0.000                                             
+=============================================================================================
+
+
+gradient_5
+                            Mixed Linear Model Regression Results
+=============================================================================================
+Model:                         MixedLM             Dependent Variable:             gradient_5
+No. Observations:              292221              Method:                         REML      
+No. Groups:                    226                 Scale:                          0.0176    
+Min. group size:               845                 Log-Likelihood:                 inf       
+Max. group size:               1788                Converged:                      Yes       
+Mean group size:               1293.0                                                        
+---------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.    z    P>|z|   [0.025     0.975] 
+---------------------------------------------------------------------------------------------
+Intercept                                 -0.010 10904.109  -0.000 1.000 -21371.670 21371.651
+C(VideoName)[T.Movie Task-c4]              0.015 11239.331   0.000 1.000 -22028.669 22028.700
+C(VideoName)[T.Movie Task-lms]             0.012 11239.331   0.000 1.000 -22028.672 22028.697
+C(VideoName)[T.Movie Task-summer]         -0.029 11239.331  -0.000 1.000 -22028.713 22028.656
+C(VideoName)[T.back to the future_6m.mp4]  0.015     0.001  11.013 0.000      0.012     0.018
+C(VideoName)[T.pulp_fiction_6m.mp4]        0.005     0.001   3.642 0.000      0.002     0.008
+C(VideoName)[T.shawshank clip_6m.mp4]      0.033     0.001  24.157 0.000      0.030     0.035
+C(VideoName)[T.the_prestige_6m.mp4]       -0.004     0.001  -3.110 0.002     -0.007    -0.002
+KDE_density                               -1.574     0.143 -10.993 0.000     -1.855    -1.293
+Group Var                                  0.000                                             
+=============================================================================================
+
+

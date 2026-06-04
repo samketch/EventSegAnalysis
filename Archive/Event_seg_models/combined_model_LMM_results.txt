@@ -1,0 +1,38 @@
+               Mixed Linear Model Regression Results
+===================================================================
+Model:                MixedLM    Dependent Variable:    KDE_density
+No. Observations:     290439     Method:                REML       
+No. Groups:           226        Scale:                 0.0000     
+Min. group size:      835        Log-Likelihood:        inf        
+Max. group size:      1782       Converged:             Yes        
+Mean group size:      1285.1                                       
+-------------------------------------------------------------------
+                      Coef.  Std.Err.   z    P>|z|  [0.025   0.975]
+-------------------------------------------------------------------
+Intercept             -0.000   74.706 -0.000 1.000 -146.420 146.420
+pca_grad_dot_all      -0.000  196.784 -0.000 1.000 -385.690 385.690
+PCA1_grad3             0.000    0.000  7.901 0.000    0.000   0.000
+PCA2_grad5            -0.000    0.000 -1.981 0.048   -0.000  -0.000
+PCA3_grad5             0.000    0.000  6.158 0.000    0.000   0.000
+pca_grad_dot_all_diff -0.000  196.784 -0.000 1.000 -385.690 385.690
+pca_grad_dot_all_lag1  0.000  196.784  0.000 1.000 -385.690 385.690
+Group Var              0.000                                       
+===================================================================
+
+                 Generalized Linear Model Regression Results                  
+==============================================================================
+Dep. Variable:            is_boundary   No. Observations:               290439
+Model:                            GLM   Df Residuals:                   290437
+Model Family:                Binomial   Df Model:                            1
+Link Function:                  Logit   Scale:                          1.0000
+Method:                          IRLS   Log-Likelihood:                -94654.
+Date:                Tue, 25 Nov 2025   Deviance:                   1.8931e+05
+Time:                        15:34:31   Pearson chi2:                 2.90e+05
+No. Iterations:                     5   Pseudo R-squ. (CS):          9.136e-05
+Covariance Type:            nonrobust                                         
+====================================================================================
+                       coef    std err          z      P>|z|      [0.025      0.975]
+------------------------------------------------------------------------------------
+Intercept           -2.1937      0.006   -354.992      0.000      -2.206      -2.182
+pca_grad_dot_all    -0.0143      0.003     -5.148      0.000      -0.020      -0.009
+====================================================================================

@@ -1,0 +1,125 @@
+PCA_1
+                            Mixed Linear Model Regression Results
+==============================================================================================
+Model:                          MixedLM               Dependent Variable:               PCA_1 
+No. Observations:               292221                Method:                           REML  
+No. Groups:                     226                   Scale:                            0.4471
+Min. group size:                845                   Log-Likelihood:                   inf   
+Max. group size:                1788                  Converged:                        Yes   
+Mean group size:                1293.0                                                        
+----------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.   z    P>|z|    [0.025     0.975]  
+----------------------------------------------------------------------------------------------
+Intercept                                 -0.038 53086.190 -0.000 1.000 -104047.057 104046.982
+C(VideoName)[T.Movie Task-c4]              0.280 58617.180  0.000 1.000 -114887.282 114887.842
+C(VideoName)[T.Movie Task-lms]            -0.110 58617.180 -0.000 1.000 -114887.672 114887.453
+C(VideoName)[T.Movie Task-summer]         -0.175 58617.180 -0.000 1.000 -114887.737 114887.388
+C(VideoName)[T.back to the future_6m.mp4]  0.017     0.007  2.543 0.011       0.004      0.031
+C(VideoName)[T.pulp_fiction_6m.mp4]        0.265     0.007 38.933 0.000       0.252      0.278
+C(VideoName)[T.shawshank clip_6m.mp4]     -0.010     0.007 -1.516 0.130      -0.024      0.003
+C(VideoName)[T.the_prestige_6m.mp4]        0.311     0.007 45.650 0.000       0.298      0.325
+KDE_density                               -5.029     0.722 -6.966 0.000      -6.444     -3.614
+Group Var                                  0.000                                              
+==============================================================================================
+
+
+PCA_2
+                        Mixed Linear Model Regression Results
+=====================================================================================
+Model:                     MixedLM          Dependent Variable:          PCA_2       
+No. Observations:          292221           Method:                      REML        
+No. Groups:                226              Scale:                       0.3446      
+Min. group size:           845              Log-Likelihood:              -259873.7021
+Max. group size:           1788             Converged:                   Yes         
+Mean group size:           1293.0                                                    
+-------------------------------------------------------------------------------------
+                                          Coef.  Std.Err.    z    P>|z| [0.025 0.975]
+-------------------------------------------------------------------------------------
+Intercept                                  0.124    0.070   1.791 0.073 -0.012  0.261
+C(VideoName)[T.Movie Task-c4]             -0.229    0.096  -2.397 0.017 -0.417 -0.042
+C(VideoName)[T.Movie Task-lms]            -0.161    0.096  -1.684 0.092 -0.349  0.026
+C(VideoName)[T.Movie Task-summer]          0.022    0.096   0.232 0.816 -0.165  0.210
+C(VideoName)[T.back to the future_6m.mp4] -0.257    0.006 -42.967 0.000 -0.269 -0.245
+C(VideoName)[T.pulp_fiction_6m.mp4]       -0.110    0.006 -18.466 0.000 -0.122 -0.099
+C(VideoName)[T.shawshank clip_6m.mp4]     -0.050    0.006  -8.361 0.000 -0.062 -0.038
+C(VideoName)[T.the_prestige_6m.mp4]       -0.107    0.006 -17.929 0.000 -0.119 -0.096
+KDE_density                                3.724    0.634   5.875 0.000  2.481  4.966
+Group Var                                  0.515    0.083                            
+=====================================================================================
+
+
+PCA_3
+                             Mixed Linear Model Regression Results
+===============================================================================================
+Model:                           MixedLM               Dependent Variable:               PCA_3 
+No. Observations:                292221                Method:                           REML  
+No. Groups:                      226                   Scale:                            0.4717
+Min. group size:                 845                   Log-Likelihood:                   inf   
+Max. group size:                 1788                  Converged:                        Yes   
+Mean group size:                 1293.0                                                        
+-----------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.    z    P>|z|    [0.025     0.975]  
+-----------------------------------------------------------------------------------------------
+Intercept                                  0.029 54587.802   0.000 1.000 -106990.096 106990.154
+C(VideoName)[T.Movie Task-c4]             -0.122 60139.958  -0.000 1.000 -117872.274 117872.030
+C(VideoName)[T.Movie Task-lms]            -0.017 60139.958  -0.000 1.000 -117872.169 117872.135
+C(VideoName)[T.Movie Task-summer]          0.142 60139.958   0.000 1.000 -117872.010 117872.294
+C(VideoName)[T.back to the future_6m.mp4]  0.057     0.007   8.157 0.000       0.043      0.071
+C(VideoName)[T.pulp_fiction_6m.mp4]       -0.448     0.007 -64.080 0.000      -0.462     -0.434
+C(VideoName)[T.shawshank clip_6m.mp4]     -0.045     0.007  -6.488 0.000      -0.059     -0.032
+C(VideoName)[T.the_prestige_6m.mp4]       -0.191     0.007 -27.255 0.000      -0.205     -0.177
+KDE_density                               -4.689     0.741  -6.323 0.000      -6.142     -3.235
+Group Var                                  0.000                                               
+===============================================================================================
+
+
+PCA_4
+                            Mixed Linear Model Regression Results
+==============================================================================================
+Model:                          MixedLM               Dependent Variable:               PCA_4 
+No. Observations:               292221                Method:                           REML  
+No. Groups:                     226                   Scale:                            0.4763
+Min. group size:                845                   Log-Likelihood:                   inf   
+Max. group size:                1788                  Converged:                        Yes   
+Mean group size:                1293.0                                                        
+----------------------------------------------------------------------------------------------
+                                          Coef.   Std.Err.   z    P>|z|    [0.025     0.975]  
+----------------------------------------------------------------------------------------------
+Intercept                                 -0.041 53466.754 -0.000 1.000 -104792.953 104792.870
+C(VideoName)[T.Movie Task-c4]              0.066 61787.933  0.000 1.000 -121102.058 121102.190
+C(VideoName)[T.Movie Task-lms]            -0.046 61787.933 -0.000 1.000 -121102.170 121102.078
+C(VideoName)[T.Movie Task-summer]         -0.024 61787.933 -0.000 1.000 -121102.148 121102.100
+C(VideoName)[T.back to the future_6m.mp4]  0.104     0.007 14.854 0.000       0.091      0.118
+C(VideoName)[T.pulp_fiction_6m.mp4]        0.101     0.007 14.367 0.000       0.087      0.115
+C(VideoName)[T.shawshank clip_6m.mp4]      0.221     0.007 31.386 0.000       0.207      0.235
+C(VideoName)[T.the_prestige_6m.mp4]        0.012     0.007  1.686 0.092      -0.002      0.026
+KDE_density                                1.411     0.745  1.894 0.058      -0.049      2.871
+Group Var                                  0.000                                              
+==============================================================================================
+
+
+PCA_5
+                        Mixed Linear Model Regression Results
+=====================================================================================
+Model:                     MixedLM          Dependent Variable:          PCA_5       
+No. Observations:          292221           Method:                      REML        
+No. Groups:                226              Scale:                       0.5103      
+Min. group size:           845              Log-Likelihood:              -317071.9576
+Max. group size:           1788             Converged:                   Yes         
+Mean group size:           1293.0                                                    
+-------------------------------------------------------------------------------------
+                                          Coef.  Std.Err.    z    P>|z| [0.025 0.975]
+-------------------------------------------------------------------------------------
+Intercept                                 -0.775    0.045 -17.342 0.000 -0.862 -0.687
+C(VideoName)[T.Movie Task-c4]              0.491    0.061   8.002 0.000  0.371  0.611
+C(VideoName)[T.Movie Task-lms]             0.886    0.061  14.446 0.000  0.766  1.006
+C(VideoName)[T.Movie Task-summer]          1.216    0.061  19.827 0.000  1.096  1.337
+C(VideoName)[T.back to the future_6m.mp4]  1.171    0.007 160.938 0.000  1.157  1.186
+C(VideoName)[T.pulp_fiction_6m.mp4]        0.876    0.007 120.439 0.000  0.861  0.890
+C(VideoName)[T.shawshank clip_6m.mp4]      0.979    0.007 134.385 0.000  0.965  0.993
+C(VideoName)[T.the_prestige_6m.mp4]        0.510    0.007  70.097 0.000  0.496  0.525
+KDE_density                               -0.931    0.771  -1.207 0.227 -2.443  0.581
+Group Var                                  0.210    0.028                            
+=====================================================================================
+
+

@@ -1,0 +1,15 @@
+</pre><hr>Preprocessing:Stage 1<br><pre>
+</pre><hr>Preprocessing:Stage 2<br><pre>
+
+/home/samketch/fsl/bin/fslmaths prefiltered_func_data filtered_func_data
+
+/home/samketch/fsl/bin/fslmaths filtered_func_data -Tmin -bin mask -odt char
+
+/home/samketch/fsl/bin/fslstats filtered_func_data -k mask -R | awk '{ print  }' -
+calculateExtrema: mask is empty
+calculateExtrema: mask is empty
+0.000000
+
+/home/samketch/fsl/bin/fslmaths filtered_func_data -Tmean mean_func
+
+/bin/rm -rf prefiltered_func_data*

@@ -1,0 +1,14 @@
+/ContrastName1	events 
+/ContrastName2	visual 
+/ContrastName3	eventvis 
+/ContrastName4	eventVvis 
+/NumWaves	2
+/NumContrasts	4
+/PPheights		5.353533e-03	2.299448e-01	1.060733e-02	1.078374e-02
+/RequiredEffect		0.952	1.239	0.936	0.967
+
+/Matrix
+1.000000e+00 0.000000e+00 
+0.000000e+00 1.000000e+00 
+5.000000e-01 5.000000e-01 
+5.000000e-01 -5.000000e-01 

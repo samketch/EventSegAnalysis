@@ -1,0 +1,21 @@
+
+/bin/cp /tmp/feat_d42b1fff.fsf design.fsf
+
+/home/samketch/fsl/bin/feat_model design
+
+mkdir .files;cp /home/samketch/fsl/doc/fsl.css .files;cp -r /home/samketch/fsl/doc/images .files/images
+
+/home/samketch/fsl/bin/fsl_sub -T 10 -l logs -N feat0_init   /home/samketch/fsl/bin/feat /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat/design.fsf -D /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat -I 1 -init
+3961
+
+/home/samketch/fsl/bin/fsl_sub -T 30 -l logs -N feat2_pre -j 3961  /home/samketch/fsl/bin/feat /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat/design.fsf -D /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat -I 1 -prestats
+4078
+
+/home/samketch/fsl/bin/fsl_sub -T 4 -l logs -N feat3_film -j 4078  /home/samketch/fsl/bin/feat /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat/design.fsf -D /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat -I 1 -stats
+4266
+
+/home/samketch/fsl/bin/fsl_sub -T 119 -l logs -N feat4_post -j 4266  /home/samketch/fsl/bin/feat /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat/design.fsf -D /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat -poststats 0 
+4488
+
+/home/samketch/fsl/bin/fsl_sub -T 1 -l logs -N feat5_stop -j 4078,4266,4488  /home/samketch/fsl/bin/feat /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat/design.fsf -D /mnt/c/Users/Sam/Documents/GitHub/EventSegAnalysis/Analysis+.feat -stop
+5956
